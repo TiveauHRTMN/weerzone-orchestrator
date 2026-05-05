@@ -1,0 +1,4 @@
+﻿db/
+secrets/
+logs/
+.env
