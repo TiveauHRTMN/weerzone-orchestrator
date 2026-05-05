@@ -1,0 +1,2 @@
+{"ts":"2026-05-02T11:33:25.545Z","stream":"stdout","chunk":"[paperclip] Skipping saved session resume for task \"86542805-98df-42a9-bcea-d6beed5cdeac\" because wake reason is issue_assigned.\n"}
+{"ts":"2026-05-02T11:33:25.557Z","stream":"stdout","chunk":"[hermes] Starting Hermes Agent (model=anthropic/claude-sonnet-4, provider=anthropic [modelInference], timeout=300s)\n"}
